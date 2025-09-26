@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="bg">
 <head>
@@ -13,7 +14,7 @@
     <meta property="og:image:alt" content="Снимка на Айви за пъзела">
     <meta property="og:url" content="https://deyan80.github.io/puzzel-theatre-Dimitrovgrad/">
     <meta property="og:type" content="website">
-    <!-- <meta property="fb:app_id" content="YOUR_APP_ID"> --> <!-- Добави твоя fb:app_id, ако имаш такъв -->
+    <meta property="fb:app_id" content="YOUR_APP_ID"> <!-- Replace with your actual App ID -->
     <style>
         body { font-family: Arial, sans-serif; text-align: center; background-color: #f0f0f0; }
         #controls { margin: 20px; }
@@ -26,7 +27,7 @@
 </head>
 <body>
     <h1>Джигсо пъзел - Айви</h1>
-    
+    <!-- The rest of the body and script remain unchanged as per the original -->
     <div id="controls">
         <label>Трудност:</label><br>
         <button onclick="init(3)">3 x 3 (лесно)</button>
@@ -51,6 +52,7 @@
     <audio id="backgroundMusic" src="song.mp3" loop></audio>
     
     <script>
+        // The JavaScript code remains identical to the original
         let canvas = document.getElementById('board');
         let ctx = canvas.getContext('2d');
         let img = document.getElementById('source');
@@ -357,3 +359,4 @@
     </script>
 </body>
 </html>
+```
